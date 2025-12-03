@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Low Fidelity - Your Brand</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="topnav">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="lowfidelity.html" class="active">Low Fidelity</a>
+    </nav>
+  </header>
+
+  <!-- Low Fidelity Section -->
+  <main class="main-content">
+    <h1>Low-Fidelity Wireframe</h1>
+    <p>This page represents the basic layout and structure of our website before full design.</p>
+
+    <ul>
+      <li>Header with navigation links</li>
+      <li>Hero section with welcome message</li>
+      <li>Product table and list</li>
+      <li>Contact form</li>
+      <li>Careers section with job listings</li>
+      <li>Footer with copyright</li>
+    </ul>
+
+    <p>Each section is designed for clarity, simplicity, and ease of navigation.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Brand. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products - Your Brand</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="topnav">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="lowfidelity.html">Low Fidelity</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h1>Our Product Line</h1>
+
+    <!-- Product Table -->
+    <section>
+      <h2>Product Comparison</h2>
+      <table border="1" cellpadding="10">
+        <tr>
+          <th>Product</th>
+          <th>Features</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Alpha</td>
+          <td>Fast, Lightweight, Durable</td>
+          <td>$99</td>
+        </tr>
+        <tr>
+          <td>Beta</td>
+          <td>Eco-friendly, Compact, Stylish</td>
+          <td>$129</td>
+        </tr>
+        <tr>
+          <td>Gamma</td>
+          <td>Advanced AI, Smart Integration</td>
+          <td>$199</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Product List -->
+    <section>
+      <h2>Top Benefits</h2>
+      <ul>
+        <li>Free shipping worldwide</li>
+        <li>24/7 customer support</li>
+        <li>1-year warranty on all products</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Brand. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — Your Brand</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="topnav">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="research.html">Research</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="lowfidelity.html" class="right">Low Fidelity</a>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Welcome to Your Brand</h1>
+        <p>We deliver quality and innovation in every product.</p>
+        <a class="btn" href="products.html">Explore Products</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Brand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers - Your Brand</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="topnav">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="careers.html" class="active">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="lowfidelity.html">Low Fidelity</a>
+    </nav>
+  </header>
+
+  <!-- Careers Section -->
+  <main class="main-content">
+    <h1>Join Our Team</h1>
+    <p>We’re always looking for passionate people to grow with us.</p>
+
+    <section>
+      <h2>Current Openings</h2>
+      <ul>
+        <li><strong>Frontend Developer</strong> – HTML, CSS, JavaScript</li>
+        <li><strong>Marketing Intern</strong> – Social media, content creation</li>
+        <li><strong>Customer Support Agent</strong> – Remote, flexible hours</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Why Work With Us?</h2>
+      <ol>
+        <li>Innovative and inclusive culture</li>
+        <li>Remote-friendly work environment</li>
+        <li>Opportunities for growth and learning</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Brand. All rights reserved.</p>
+  </footer>
+</body>
+</html>
